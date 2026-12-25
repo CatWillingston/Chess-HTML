@@ -7,7 +7,7 @@ You can play the live version here: [chess-html.web.app](https://chess-html.web.
 
 ## ✨ Features
 * **Single-File Setup:** Everything runs directly in the browser with zero dependencies or installations.
-* **Custom Rules & Variants:** Includes custom board setups and experimental piece mechanics.
+* **Difficulties:** Arranges from easy up to grandmaster (Stockfish API)
 * **Mobile & Desktop Friendly:** Playable via tap or drag-and-drop.
 
 ## 🚀 How to Run Locally
