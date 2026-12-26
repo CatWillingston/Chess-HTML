@@ -1,20 +1,22 @@
-# Chess-HTML ♟️
+# ♜ Castly
 
-A browser-based chess game built entirely in a single HTML file with JavaScript and CSS. Made with Claude.
+A lightweight chess game in your browser.
 
-## 🎮 Play Online
-You can play the live version here: [chess-html.web.app](https://chess-html.web.app/)
+**Play:** https://castlychess.web.app
 
-## ✨ Features
-* **Single-File Setup:** Everything runs directly in the browser with zero dependencies or installations.
-* **Difficulties:** Arranges from easy up to grandmaster (Stockfish API)
-* **Mobile & Desktop Friendly:** Playable via tap or drag-and-drop.
+## Features
+- Six bot levels, from Easy to Grandmaster
+- 2 players on one device
+- Online matches with star ratings and a leaderboard
+- Accounts, guest mode, usernames and profile pictures
+- Board and site themes, daily quotes
+- Move comments and statistics
+- English, Spanish and Russian
 
-## 🚀 How to Run Locally
-1. Download the `.html` file from this repository.
-2. Double-click the file to open it in any web browser (Chrome, Safari, Firefox, Edge).
+## Built with
+HTML, CSS, JavaScript and Firebase (Hosting, Authentication, Firestore)
 
-## 🛠️ Built With
-* HTML5
-* CSS3
-* Vanilla JavaScript
+## Credits
+- Vibecoded by Cat Willingston with help from Claude
+- Inspired by Chess.com
+- Grandmaster level uses [Stockfish.js](https://github.com/nmrugg/stockfish.js) (GPLv3)
